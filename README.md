@@ -1,6 +1,6 @@
 # Liora Bakehouse — Courtyard Cafe & Artisan Bakery Platform
 
-> A full-stack modern cafe, bakery storefront, **QR table-ordering system**, and role-based **Admin CMS** built with **Laravel 13**, **Inertia 3**, **React 19**, **Tailwind CSS 4**, **TypeScript**, and **Laravel Fortify**.
+> A full-stack modern cafe, artisan bakery storefront, **QR table-ordering system**, and role-based **Admin CMS** built with **Laravel 13**, **Inertia 3**, **React 19**, **Tailwind CSS 4**, **TypeScript**, and **Laravel Fortify**.
 
 [![Laravel 13](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
@@ -10,46 +10,77 @@
 
 ---
 
-## Screenshots
+## Page-by-Page Visual Walkthrough (Full Page + Screen Size)
 
-### Storefront Hero (Desktop Screen)
-![Liora Bakehouse Hero Screen](docs/screenshots/home-screen.png)
+Every page below shows the **Full-Page Capture** first (complete vertical scroll from header to footer), followed by the **Desktop Screen-Size Capture (`1440×900`)**.
 
-### Product Catalog & Filtering (Desktop Screen)
-![Liora Bakehouse Catalog Screen](docs/screenshots/catalog-screen.png)
+### 1. Storefront Home (`/`)
+Editorial cafe hero with bakehouse hours, category shortcuts, freshly baked menu sections (Bread, Pastry, Cakes, Cookies, Coffee, Boxes), and the interactive **24-table QR code grid** so dine-in guests can jump straight into their table session.
 
-### Admin Dashboard (`/admin`)
+**Full Page (`1440×5787`):**
+![Liora Bakehouse Home Full Page](docs/screenshots/home-full.png)
+
+**Screen Size (`1440×900`):**
+![Liora Bakehouse Home Screen Size](docs/screenshots/home-screen.png)
+
+---
+
+### 2. Menu & Product Catalog (`/products`)
+Filterable catalog of all 22 bakes with live keyword search, counter/category dropdown, maker/brand selector, sort order, `Min ₹` / `Max ₹` price bounds, and an `In stock only` toggle.
+
+**Full Page (`1440×4205`):**
+![Liora Bakehouse Catalog Full Page](docs/screenshots/catalog-full.png)
+
+**Screen Size (`1440×900`):**
+![Liora Bakehouse Catalog Screen Size](docs/screenshots/catalog-screen.png)
+
+---
+
+### 3. Product Detail Page (`/product/berry-lattice-pie`)
+Multi-image gallery with lightbox view, quantity selector, table-order CTA, SKU & stock counter, dietary/sale policy card, customer review submission form, and related recommendations.
+
+**Full Page (`1440×3965`):**
+![Liora Bakehouse Product Detail Full Page](docs/screenshots/product-detail.png)
+
+**Screen Size (`1440×900`):**
+![Liora Bakehouse Product Detail Screen Size](docs/screenshots/product-detail-screen.png)
+
+---
+
+### 4. Curated Collections (`/collections`)
+Themed bakehouse rooms (*The bread shelf*, *The pastry case*, *The cake table*, *Coffee hour*) with editorial photography linking into filtered product groups.
+
+**Full Page (`1440×1950`):**
+![Liora Bakehouse Collections Full Page](docs/screenshots/collections-full.png)
+
+**Screen Size (`1440×900`):**
+![Liora Bakehouse Collections Screen Size](docs/screenshots/collections-screen.png)
+
+---
+
+### 5. Admin Dashboard (`/admin`)
+Role-protected operations view displaying revenue, order volume, pending queue, customer count, recent orders, low-stock alerts, and quick navigation across all CMS modules.
+
+**Screen Size (`1440×900`):**
 ![Liora Bakehouse Admin Dashboard](docs/screenshots/admin-dashboard.png)
 
-### Full-Page Previews
+---
 
-<details>
-<summary><strong>Click to view full-page Home, Catalog, Product Detail & Collections screenshots</strong></summary>
+### 6. Admin Product Management (`/admin/products`)
+Manage product pricing, variants, stock levels, categories, and visibility from one clean data table.
 
-#### Full Home Page (with QR Table Grid)
-![Liora Bakehouse Full Home](docs/screenshots/home-full.png)
+**Full Page (`1440×1171`):**
+![Liora Bakehouse Admin Products Full Page](docs/screenshots/admin-products-full.png)
 
-#### Full Menu & Catalog (22 Bakes)
-![Liora Bakehouse Full Catalog](docs/screenshots/catalog-full.png)
-
-#### Product Detail Page (`/product/berry-lattice-pie`)
-![Liora Bakehouse Product Detail](docs/screenshots/product-detail.png)
-
-#### Curated Collections (`/collections`)
-![Liora Bakehouse Collections](docs/screenshots/collections-full.png)
-
-</details>
+**Screen Size (`1440×900`):**
+![Liora Bakehouse Admin Products Screen Size](docs/screenshots/admin-products-screen.png)
 
 ---
 
 ## Key Features
 
 - **Courtyard QR Table Ordering (`/t/{table}`):** Each table opens a dedicated menu flow so guests can browse, build a table tray, and send orders directly to the kitchen.
-- **Full E-Commerce Storefront:**
-  - Category-grouped menu (Bread, Pastry, Cakes, Cookies, Coffee, Boxes)
-  - Search, category/maker filters, price range (`Min ₹` / `Max ₹`), and in-stock toggle
-  - Product detail gallery, stock status, customer reviews, and related recommendations
-  - Shopping bag, coupon codes, checkout, signed order confirmation, and customer wishlist/orders
+- **Full E-Commerce Storefront:** Category-grouped menu, search & filtering, product reviews, shopping bag, coupon codes, checkout, signed order confirmation, and customer wishlist/orders.
 - **Role-Based Admin Panel (`/admin`):**
   - **Admin & Staff:** Manage products, categories, brands, collections, orders, customers, coupons, reviews, banners, reels, bulk/catering inquiries, contact messages, CMS pages, and homepage layout.
   - **Admin Only:** Site branding/settings and team role management.
@@ -95,8 +126,7 @@ npm run build
 php artisan serve --host=127.0.0.1 --port=8130
 ```
 
-> **PHP Extensions Required:** `iconv`, `intl`, `bcmath`, `pdo_mysql`.  
-> *(If using custom local PHP configs, ensure `PHP_INI_SCAN_DIR="${PHP_INI_SCAN_DIR:-}:$HOME/.config/php/conf.d"` is exported.)*
+> **PHP Extensions Required:** `iconv`, `intl`, `bcmath`, `pdo_mysql`.
 
 ---
 
@@ -129,7 +159,7 @@ php artisan serve --host=127.0.0.1 --port=8130
 │   ├── store.php           # Public storefront & customer account routes
 │   ├── admin.php           # Role-protected /admin routes
 │   └── web.php             # Dashboard redirect & route registration
-└── docs/screenshots/       # Real rendered storefront & admin previews
+└── docs/screenshots/       # Real full-page & screen-size previews
 ```
 
 ---
