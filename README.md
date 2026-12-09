@@ -10,70 +10,89 @@
 
 ---
 
-## Page-by-Page Visual Walkthrough (Full Page + Screen Size)
+## Page-by-Page Visual Walkthrough (Full Page & Screen Size — Side by Side)
 
-Every page below shows the **Full-Page Capture** first (complete vertical scroll from header to footer), followed by the **Desktop Screen-Size Capture (`1440×900`)**.
+> Click any preview below to view the full-resolution `1440px` PNG.
 
 ### 1. Storefront Home (`/`)
-Editorial cafe hero with bakehouse hours, category shortcuts, freshly baked menu sections (Bread, Pastry, Cakes, Cookies, Coffee, Boxes), and the interactive **24-table QR code grid** so dine-in guests can jump straight into their table session.
+Editorial cafe hero with bakehouse hours, category shortcuts, freshly baked menu sections (Bread, Pastry, Cakes, Cookies, Coffee, Boxes), and the interactive **24-table QR code grid** for dine-in table ordering.
 
-**Full Page (`1440×5787`):**
-![Liora Bakehouse Home Full Page](docs/screenshots/home-full.png)
-
-**Screen Size (`1440×900`):**
-![Liora Bakehouse Home Screen Size](docs/screenshots/home-screen.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×5787)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/home-full.png" alt="Liora Bakehouse Home Full Page" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/home-screen.png" alt="Liora Bakehouse Home Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
 ### 2. Menu & Product Catalog (`/products`)
 Filterable catalog of all 22 bakes with live keyword search, counter/category dropdown, maker/brand selector, sort order, `Min ₹` / `Max ₹` price bounds, and an `In stock only` toggle.
 
-**Full Page (`1440×4205`):**
-![Liora Bakehouse Catalog Full Page](docs/screenshots/catalog-full.png)
-
-**Screen Size (`1440×900`):**
-![Liora Bakehouse Catalog Screen Size](docs/screenshots/catalog-screen.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×4205)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-full.png" alt="Liora Bakehouse Catalog Full Page" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-screen.png" alt="Liora Bakehouse Catalog Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
 ### 3. Product Detail Page (`/product/berry-lattice-pie`)
 Multi-image gallery with lightbox view, quantity selector, table-order CTA, SKU & stock counter, dietary/sale policy card, customer review submission form, and related recommendations.
 
-**Full Page (`1440×3965`):**
-![Liora Bakehouse Product Detail Full Page](docs/screenshots/product-detail.png)
-
-**Screen Size (`1440×900`):**
-![Liora Bakehouse Product Detail Screen Size](docs/screenshots/product-detail-screen.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×3965)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail.png" alt="Liora Bakehouse Product Detail Full Page" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail-screen.png" alt="Liora Bakehouse Product Detail Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
 ### 4. Curated Collections (`/collections`)
-Themed bakehouse rooms (*The bread shelf*, *The pastry case*, *The cake table*, *Coffee hour*) with editorial photography linking into filtered product groups.
+Themed bakehouse rooms (*The bread shelf*, *The pastry case*, *The cake table*, *Coffee hour*) linking directly into filtered product groups.
 
-**Full Page (`1440×1950`):**
-![Liora Bakehouse Collections Full Page](docs/screenshots/collections-full.png)
-
-**Screen Size (`1440×900`):**
-![Liora Bakehouse Collections Screen Size](docs/screenshots/collections-screen.png)
-
----
-
-### 5. Admin Dashboard (`/admin`)
-Role-protected operations view displaying revenue, order volume, pending queue, customer count, recent orders, low-stock alerts, and quick navigation across all CMS modules.
-
-**Screen Size (`1440×900`):**
-![Liora Bakehouse Admin Dashboard](docs/screenshots/admin-dashboard.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×1950)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-full.png" alt="Liora Bakehouse Collections Full Page" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-screen.png" alt="Liora Bakehouse Collections Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
-### 6. Admin Product Management (`/admin/products`)
-Manage product pricing, variants, stock levels, categories, and visibility from one clean data table.
+### 5. Admin Panel (`/admin` & `/admin/products`)
+Role-protected operations view displaying revenue, orders, pending queue, customer count, low-stock alerts, and centralized product/inventory management.
 
-**Full Page (`1440×1171`):**
-![Liora Bakehouse Admin Products Full Page](docs/screenshots/admin-products-full.png)
-
-**Screen Size (`1440×900`):**
-![Liora Bakehouse Admin Products Screen Size](docs/screenshots/admin-products-screen.png)
+<table>
+  <tr>
+    <th align="center">Admin Dashboard (1440×900)</th>
+    <th align="center">Admin Products Full (1440×1171)</th>
+    <th align="center">Admin Products Screen (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-dashboard.png" alt="Liora Bakehouse Admin Dashboard" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-products-full.png" alt="Liora Bakehouse Admin Products Full" width="240" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-products-screen.png" alt="Liora Bakehouse Admin Products Screen" width="280" /></td>
+  </tr>
+</table>
 
 ---
 
